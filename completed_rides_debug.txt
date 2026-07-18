@@ -1,0 +1,109 @@
+--- Completed Rides for Driver ID 2 ---
+Ride ID: 1 | Fare/Seat: 150.0 | Accepted count: 0 | Earning: 0.0 | Time: 2026-06-18 17:11:18.916562
+Ride ID: 2 | Fare/Seat: 200.0 | Accepted count: 1 | Earning: 200.0 | Time: 2026-06-19 04:00:00
+Ride ID: 88 | Fare/Seat: 200.0 | Accepted count: 1 | Earning: 200.0 | Time: 2026-06-19 04:00:00
+Ride ID: 89 | Fare/Seat: 200.0 | Accepted count: 1 | Earning: 200.0 | Time: 2026-06-19 09:00:00
+Ride ID: 90 | Fare/Seat: 200.0 | Accepted count: 1 | Earning: 200.0 | Time: 2026-06-19 09:00:00
+Ride ID: 91 | Fare/Seat: 200.0 | Accepted count: 1 | Earning: 200.0 | Time: 2026-06-19 09:00:00
+Ride ID: 92 | Fare/Seat: 100.0 | Accepted count: 2 | Earning: 200.0 | Time: 2026-06-19 09:10:00
+Ride ID: 93 | Fare/Seat: 100.0 | Accepted count: 2 | Earning: 200.0 | Time: 2026-06-19 09:10:00
+Ride ID: 94 | Fare/Seat: 100.0 | Accepted count: 2 | Earning: 200.0 | Time: 2026-06-19 09:20:00
+
+Total Calculated Earnings: 1600.0
+
+
+--- Completed Rides for All Drivers ---
+Driver: 2 | Ride ID: 1 | Fare: 150.0 | Passengers: 0 | Earning: 0.0
+Driver: 2 | Ride ID: 2 | Fare: 200.0 | Passengers: 1 | Earning: 200.0
+Driver: 10 | Ride ID: 3 | Fare: 150.0 | Passengers: 1 | Earning: 150.0
+Driver: 10 | Ride ID: 4 | Fare: 150.0 | Passengers: 1 | Earning: 150.0
+Driver: 10 | Ride ID: 5 | Fare: 150.0 | Passengers: 1 | Earning: 150.0
+Driver: 10 | Ride ID: 6 | Fare: 150.0 | Passengers: 1 | Earning: 150.0
+Driver: 10 | Ride ID: 7 | Fare: 150.0 | Passengers: 1 | Earning: 150.0
+Driver: 10 | Ride ID: 8 | Fare: 150.0 | Passengers: 1 | Earning: 150.0
+Driver: 10 | Ride ID: 9 | Fare: 150.0 | Passengers: 1 | Earning: 150.0
+Driver: 10 | Ride ID: 10 | Fare: 150.0 | Passengers: 1 | Earning: 150.0
+Driver: 12 | Ride ID: 11 | Fare: 120.0 | Passengers: 1 | Earning: 120.0
+Driver: 12 | Ride ID: 12 | Fare: 120.0 | Passengers: 1 | Earning: 120.0
+Driver: 12 | Ride ID: 13 | Fare: 120.0 | Passengers: 1 | Earning: 120.0
+Driver: 12 | Ride ID: 14 | Fare: 120.0 | Passengers: 1 | Earning: 120.0
+Driver: 12 | Ride ID: 15 | Fare: 120.0 | Passengers: 1 | Earning: 120.0
+Driver: 12 | Ride ID: 16 | Fare: 120.0 | Passengers: 1 | Earning: 120.0
+Driver: 12 | Ride ID: 17 | Fare: 120.0 | Passengers: 1 | Earning: 120.0
+Driver: 12 | Ride ID: 18 | Fare: 120.0 | Passengers: 1 | Earning: 120.0
+Driver: 13 | Ride ID: 19 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 20 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 21 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 22 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 23 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 24 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 25 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 26 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 27 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 28 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 29 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 13 | Ride ID: 30 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 14 | Ride ID: 31 | Fare: 130.0 | Passengers: 1 | Earning: 130.0
+Driver: 14 | Ride ID: 32 | Fare: 130.0 | Passengers: 1 | Earning: 130.0
+Driver: 14 | Ride ID: 33 | Fare: 130.0 | Passengers: 1 | Earning: 130.0
+Driver: 14 | Ride ID: 34 | Fare: 130.0 | Passengers: 1 | Earning: 130.0
+Driver: 14 | Ride ID: 35 | Fare: 130.0 | Passengers: 1 | Earning: 130.0
+Driver: 14 | Ride ID: 36 | Fare: 130.0 | Passengers: 1 | Earning: 130.0
+Driver: 14 | Ride ID: 37 | Fare: 130.0 | Passengers: 1 | Earning: 130.0
+Driver: 14 | Ride ID: 38 | Fare: 130.0 | Passengers: 1 | Earning: 130.0
+Driver: 5 | Ride ID: 39 | Fare: 110.0 | Passengers: 1 | Earning: 110.0
+Driver: 5 | Ride ID: 40 | Fare: 110.0 | Passengers: 1 | Earning: 110.0
+Driver: 5 | Ride ID: 41 | Fare: 110.0 | Passengers: 1 | Earning: 110.0
+Driver: 5 | Ride ID: 42 | Fare: 110.0 | Passengers: 1 | Earning: 110.0
+Driver: 5 | Ride ID: 43 | Fare: 110.0 | Passengers: 1 | Earning: 110.0
+Driver: 5 | Ride ID: 44 | Fare: 110.0 | Passengers: 1 | Earning: 110.0
+Driver: 5 | Ride ID: 45 | Fare: 110.0 | Passengers: 1 | Earning: 110.0
+Driver: 5 | Ride ID: 46 | Fare: 110.0 | Passengers: 1 | Earning: 110.0
+Driver: 12 | Ride ID: 47 | Fare: 80.0 | Passengers: 1 | Earning: 80.0
+Driver: 12 | Ride ID: 48 | Fare: 80.0 | Passengers: 1 | Earning: 80.0
+Driver: 12 | Ride ID: 49 | Fare: 80.0 | Passengers: 1 | Earning: 80.0
+Driver: 12 | Ride ID: 50 | Fare: 80.0 | Passengers: 1 | Earning: 80.0
+Driver: 12 | Ride ID: 51 | Fare: 80.0 | Passengers: 1 | Earning: 80.0
+Driver: 12 | Ride ID: 52 | Fare: 80.0 | Passengers: 1 | Earning: 80.0
+Driver: 12 | Ride ID: 53 | Fare: 80.0 | Passengers: 1 | Earning: 80.0
+Driver: 12 | Ride ID: 54 | Fare: 80.0 | Passengers: 1 | Earning: 80.0
+Driver: 14 | Ride ID: 55 | Fare: 90.0 | Passengers: 1 | Earning: 90.0
+Driver: 14 | Ride ID: 56 | Fare: 90.0 | Passengers: 1 | Earning: 90.0
+Driver: 14 | Ride ID: 57 | Fare: 90.0 | Passengers: 1 | Earning: 90.0
+Driver: 14 | Ride ID: 58 | Fare: 90.0 | Passengers: 1 | Earning: 90.0
+Driver: 14 | Ride ID: 59 | Fare: 90.0 | Passengers: 1 | Earning: 90.0
+Driver: 14 | Ride ID: 60 | Fare: 90.0 | Passengers: 1 | Earning: 90.0
+Driver: 14 | Ride ID: 61 | Fare: 90.0 | Passengers: 1 | Earning: 90.0
+Driver: 14 | Ride ID: 62 | Fare: 90.0 | Passengers: 1 | Earning: 90.0
+Driver: 11 | Ride ID: 63 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 11 | Ride ID: 64 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 11 | Ride ID: 65 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 11 | Ride ID: 66 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 11 | Ride ID: 67 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 11 | Ride ID: 68 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 11 | Ride ID: 69 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 11 | Ride ID: 70 | Fare: 100.0 | Passengers: 1 | Earning: 100.0
+Driver: 15 | Ride ID: 71 | Fare: 70.0 | Passengers: 0 | Earning: 0.0
+Driver: 15 | Ride ID: 72 | Fare: 70.0 | Passengers: 0 | Earning: 0.0
+Driver: 15 | Ride ID: 73 | Fare: 70.0 | Passengers: 0 | Earning: 0.0
+Driver: 15 | Ride ID: 74 | Fare: 70.0 | Passengers: 0 | Earning: 0.0
+Driver: 15 | Ride ID: 75 | Fare: 70.0 | Passengers: 0 | Earning: 0.0
+Driver: 10 | Ride ID: 76 | Fare: 160.0 | Passengers: 0 | Earning: 0.0
+Driver: 10 | Ride ID: 77 | Fare: 160.0 | Passengers: 0 | Earning: 0.0
+Driver: 10 | Ride ID: 78 | Fare: 160.0 | Passengers: 0 | Earning: 0.0
+Driver: 10 | Ride ID: 79 | Fare: 160.0 | Passengers: 0 | Earning: 0.0
+Driver: 13 | Ride ID: 80 | Fare: 140.0 | Passengers: 0 | Earning: 0.0
+Driver: 13 | Ride ID: 81 | Fare: 140.0 | Passengers: 0 | Earning: 0.0
+Driver: 13 | Ride ID: 82 | Fare: 140.0 | Passengers: 0 | Earning: 0.0
+Driver: 13 | Ride ID: 83 | Fare: 140.0 | Passengers: 0 | Earning: 0.0
+Driver: 7 | Ride ID: 84 | Fare: 100.0 | Passengers: 0 | Earning: 0.0
+Driver: 7 | Ride ID: 85 | Fare: 100.0 | Passengers: 0 | Earning: 0.0
+Driver: 7 | Ride ID: 86 | Fare: 100.0 | Passengers: 0 | Earning: 0.0
+Driver: 7 | Ride ID: 87 | Fare: 100.0 | Passengers: 0 | Earning: 0.0
+Driver: 2 | Ride ID: 88 | Fare: 200.0 | Passengers: 1 | Earning: 200.0
+Driver: 2 | Ride ID: 89 | Fare: 200.0 | Passengers: 1 | Earning: 200.0
+Driver: 2 | Ride ID: 90 | Fare: 200.0 | Passengers: 1 | Earning: 200.0
+Driver: 2 | Ride ID: 91 | Fare: 200.0 | Passengers: 1 | Earning: 200.0
+Driver: 2 | Ride ID: 92 | Fare: 100.0 | Passengers: 2 | Earning: 200.0
+Driver: 2 | Ride ID: 93 | Fare: 100.0 | Passengers: 2 | Earning: 200.0
+Driver: 2 | Ride ID: 94 | Fare: 100.0 | Passengers: 2 | Earning: 200.0
